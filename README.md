@@ -16,4 +16,4 @@ This repository contains the LaTeX source code for my resume. I chose LaTeX to e
 
 ---
 
-Created with ❤️ by [Yeshwanth Krishna](https://yeshwanth.online)
+Created with ❤️ by [Yeshwanth Krishna](https://yeshwanth.net)
